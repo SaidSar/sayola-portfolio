@@ -115,8 +115,8 @@ export default function Hero() {
           </div>
 
           <p className="fade-up d4" style={S.desc}>
-            Construyo experiencias digitales que viven entre el código limpio y el diseño épico.
-            Desde arquitecturas web escalables hasta videojuegos inmersivos — si existe en una pantalla, puedo crearlo.
+            Desarrollo aplicaciones web, móviles y videojuegos. Trabajo con React, ASP.NET Core y Godot,
+            y me enfoco en código limpio, arquitectura clara y una interfaz cuidada.
           </p>
 
           <ul className="fade-up d5" style={S.pills} aria-label="Tecnologías principales">
