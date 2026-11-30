@@ -47,7 +47,7 @@ const PROJECTS = [
     sub: 'API de gestión logística de envíos',
     desc: 'Proyecto académico. API REST que genera etiquetas PDF con código de barras Code128, registra la entrega a una transportadora simulada y rastrea por número de guía.',
     stack: ['ASP.NET Core', '.NET 10', 'EF Core', 'Azure SQL', 'QuestPDF', 'ZXing.Net', 'Swagger'],
-    status: 'dev',
+    status: 'done',
     accent: '#22d3ee',
     github: 'https://github.com/SaidSar/gestion-envios-api',
     demo: null,
@@ -84,6 +84,7 @@ const PROJECTS = [
 const STATUS = {
   live: { label: 'En producción', style: { border:'1px solid rgba(34,211,238,.4)', color:'#22d3ee', background:'rgba(34,211,238,.05)' } },
   dev:  { label: 'En desarrollo', style: { border:'1px solid rgba(251,191,36,.4)', color:'#fbbf24', background:'rgba(251,191,36,.05)' } },
+  done: { label: 'Completado',    style: { border:'1px solid rgba(167,139,250,.45)', color:'#a78bfa', background:'rgba(139,92,246,.06)' } },
 }
 
 const mono = { fontFamily:"'JetBrains Mono',monospace" }
