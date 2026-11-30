@@ -18,6 +18,10 @@ export const FORMSPREE_ID = ''
 // Vacío → no se muestra el botón "Descargar CV".
 export const CV_URL = ''
 
+// PLACEHOLDER: año de egreso, por ejemplo '2026'.
+// Vacío → no se muestra la tarjeta "Año de egreso" en Sobre mí.
+export const GRADUATION_YEAR = ''
+
 export const FORM_READY = FORMSPREE_ID !== ''
 
 export const displayUrl = (url) => url.replace(/^https?:\/\/(www\.)?/, '')

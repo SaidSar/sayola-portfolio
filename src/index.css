@@ -202,7 +202,9 @@
 .skill-dot.on { background:#8b5cf6; border-color:#8b5cf6; box-shadow:0 0 6px rgba(139,92,246,.7); }
 .skill-level.c .skill-dot.on { background:#22d3ee; border-color:#22d3ee; box-shadow:0 0 6px rgba(34,211,238,.7); }
 .stats-grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:1rem; }
+.stats-grid.single { grid-template-columns:minmax(0,1fr); }
 .stat-num { font-family:'Syne',sans-serif; font-weight:800; font-size:clamp(2rem, 4.5vw, 2.5rem); }
+.stat-text { font-size:clamp(1.4rem, 3vw, 1.75rem); line-height:1.2; }
 .skill-card { background:#13131a;border:1px solid #1e1e2a;border-radius:12px;padding:1.5rem;transition:border-color .4s, opacity .65s ease, transform .65s ease; }
 .skill-card:hover { border-color:rgba(139,92,246,.3); }
 

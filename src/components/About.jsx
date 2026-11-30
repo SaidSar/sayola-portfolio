@@ -1,11 +1,11 @@
 import useReveal from '../hooks/useReveal'
 import SectionHeader from './SectionHeader'
-import { CV_URL } from '../config/site'
+import { CV_URL, GRADUATION_YEAR } from '../config/site'
 
 const FACTS = [
-  { num: '7.º',  label: 'Semestre — UAdeO' },
-  { num: '2027', label: 'Graduación esperada' },
-]
+  { num: 'Ing. en Software', label: 'UAdeO', text: true },
+  GRADUATION_YEAR && { num: GRADUATION_YEAR, label: 'Año de egreso' },
+].filter(Boolean)
 
 const AREAS = ['Web', 'Móvil', 'Videojuegos']
 
@@ -20,9 +20,8 @@ export default function About() {
         <div ref={ref} className="about-grid">
           <div className={`reveal${visible ? ' in' : ''}`}>
             <p className="about-bio">
-              Soy estudiante de 7.º semestre de la Licenciatura en Ingeniería de Software en la UAdeO (Sinaloa),
-              con graduación esperada en 2027. Desarrollo proyectos web, móviles y videojuegos,
-              y actualmente busco prácticas profesionales.
+              Soy Ingeniero de Software por la UAdeO (Sinaloa).
+              Desarrollo proyectos web, móviles y videojuegos.
             </p>
             <ul className="about-areas" aria-label="Áreas de trabajo">
               {AREAS.map(a => <li key={a} className="pill">{a}</li>)}
@@ -33,17 +32,17 @@ export default function About() {
           </div>
 
           <div className={`about-facts reveal${visible ? ' in' : ''}`} style={{ transitionDelay:'150ms' }}>
-            <div className="stats-grid">
+            <div className={`stats-grid${FACTS.length === 1 ? ' single' : ''}`}>
               {FACTS.map(f => (
                 <div key={f.label} className="about-fact">
-                  <div className="grad-text stat-num">{f.num}</div>
+                  <div className={`grad-text stat-num${f.text ? ' stat-text' : ''}`}>{f.num}</div>
                   <div className="about-fact-label">{f.label}</div>
                 </div>
               ))}
             </div>
             <div className="about-status">
               <span className="anim-pulse" aria-hidden="true" />
-              Buscando prácticas profesionales
+              Disponible para proyectos y colaboraciones
             </div>
           </div>
         </div>

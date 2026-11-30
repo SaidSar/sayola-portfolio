@@ -3,7 +3,7 @@ import { scrollToId } from '../utils/scroll'
 import { GITHUB_URL, LINKEDIN_URL } from '../config/site'
 import { GitHubIcon, LinkedInIcon } from './Icons'
 
-const ROLES = ['Estudiante de Ingeniería de Software', 'Desarrollador Web', 'Desarrollador Móvil', 'Desarrollo de Videojuegos']
+const ROLES = ['Ingeniero de Software', 'Desarrollador Web', 'Desarrollador Móvil', 'Desarrollo de Videojuegos']
 const TECH = ['React', 'React Native', 'Azure', 'Godot Engine', 'Microsoft.NET', 'Tailwind CSS']
 const SOCIALS = [
   { label: 'GitHub',   href: GITHUB_URL,   Icon: GitHubIcon },
@@ -14,9 +14,9 @@ const S = {
   orb1: { position:'absolute', top:'22%', right:'22%', width:'min(380px, 90vw)', height:'min(380px, 90vw)', borderRadius:'50%', background:'rgba(139,92,246,.08)', filter:'blur(120px)', pointerEvents:'none' },
   orb2: { position:'absolute', bottom:'20%', left:'15%', width:'min(320px, 80vw)', height:'min(320px, 80vw)', borderRadius:'50%', background:'rgba(34,211,238,.05)', filter:'blur(100px)', pointerEvents:'none' },
   scanLine: { position:'absolute', left:0, right:0, height:60, background:'linear-gradient(to bottom,transparent,rgba(34,211,238,.08),transparent)', pointerEvents:'none', zIndex:2 },
-  statusBadge: { position:'absolute', top:14, left:14, zIndex:3, display:'flex', alignItems:'center', gap:'.5rem', background:'rgba(7,7,9,.8)', backdropFilter:'blur(8px)', border:'1px solid #1e1e2a', padding:'.35rem .9rem', borderRadius:999 },
+  statusBadge: { position:'absolute', top:14, left:14, maxWidth:'calc(100% - 28px)', zIndex:3, display:'flex', alignItems:'center', gap:'.5rem', background:'rgba(7,7,9,.8)', backdropFilter:'blur(8px)', border:'1px solid #1e1e2a', padding:'.35rem .9rem', borderRadius:999 },
   statusDot: { width:8, height:8, borderRadius:'50%', background:'#22d3ee', flexShrink:0 },
-  statusTxt: { fontFamily:"'JetBrains Mono',monospace", fontSize:'.7rem', color:'#22d3ee', letterSpacing:'.1em' },
+  statusTxt: { fontFamily:"'JetBrains Mono',monospace", fontSize:'.7rem', color:'#22d3ee', letterSpacing:'.05em', lineHeight:1.35 },
   col: { display:'flex', flexDirection:'column', gap:'1.3rem' },
   eyebrow: { display:'flex', alignItems:'center', gap:'.75rem' },
   eyebrowLine: { height:1, width:32, background:'linear-gradient(90deg,#8b5cf6,#22d3ee)' },
@@ -87,7 +87,7 @@ export default function Hero() {
               </div>
               <div style={S.statusBadge}>
                 <span className="anim-pulse" aria-hidden="true" style={S.statusDot} />
-                <span style={S.statusTxt}>Disponible para prácticas</span>
+                <span style={S.statusTxt}>Disponible para proyectos y colaboraciones</span>
               </div>
             </div>
           </div>
