@@ -141,13 +141,26 @@
 .btn-s:hover { border-color:#8b5cf6;color:#fff;box-shadow:0 0 20px rgba(139,92,246,.25); }
 
 /* About */
-.about-grid { display:grid; grid-template-columns:minmax(0,1.3fr) minmax(0,1fr); gap:4rem; align-items:center; }
-.about-bio { color:#cbd5e1; font-size:1.05rem; line-height:1.8; font-weight:300; max-width:560px; }
-.about-areas { display:flex; flex-wrap:wrap; gap:.45rem; list-style:none; margin:1.5rem 0 0; padding:0; }
-.about-cv { display:inline-block; margin-top:2rem; text-decoration:none; }
-.about-facts { display:flex; flex-direction:column; gap:1rem; }
-.about-fact { background:#13131a; border:1px solid #1e1e2a; border-radius:12px; padding:1.5rem; text-align:center; }
-.about-fact-label { font-size:.75rem; color:var(--txt-dim); margin-top:.25rem; letter-spacing:.04em; }
+.section-tight { padding:4.5rem 0; }
+.section-header.compact { margin-bottom:2.25rem; }
+.section-header.compact .section-title { font-size:clamp(1.9rem, 4.5vw, 2.6rem); }
+.about-grid { display:grid; grid-template-columns:minmax(0,1fr) minmax(0,1.7fr); gap:3rem; align-items:start; }
+.about-main { display:flex; flex-direction:column; align-items:flex-start; gap:1.5rem; }
+.about-bio { color:#cbd5e1; font-size:1.02rem; line-height:1.8; font-weight:300; max-width:520px; }
+.about-cv { display:inline-block; text-decoration:none; }
+.area-grid { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:1rem; }
+.area-card { background:#13131a; border:1px solid #1e1e2a; border-radius:12px; padding:1.25rem; transition:border-color .4s, opacity .65s ease, transform .65s ease; }
+.area-card:hover { border-color:rgba(139,92,246,.35); }
+.area-card.c:hover { border-color:rgba(34,211,238,.35); }
+.area-head { display:flex; align-items:center; gap:.6rem; }
+.area-icon { font-size:1rem; color:#8b5cf6; }
+.area-card.c .area-icon { color:#22d3ee; }
+.area-title { font-family:'Syne',sans-serif; font-weight:700; font-size:1rem; color:#fff; }
+.area-count { margin-top:.35rem; font-family:'JetBrains Mono',monospace; font-size:.7rem; letter-spacing:.1em; text-transform:uppercase; color:var(--txt-dim); }
+.area-tech { list-style:none; margin:1rem 0 0; padding:0; display:flex; flex-direction:column; gap:.5rem; }
+.area-tech li { display:flex; align-items:center; gap:.5rem; font-size:.8rem; color:#94a3b8; overflow-wrap:anywhere; }
+.area-dot { width:6px; height:6px; border-radius:50%; flex-shrink:0; background:#8b5cf6; box-shadow:0 0 6px rgba(139,92,246,.7); }
+.area-card.c .area-dot { background:#22d3ee; box-shadow:0 0 6px rgba(34,211,238,.7); }
 .about-status {
   display:flex; align-items:center; justify-content:center; gap:.75rem; padding:1rem 1.25rem;
   border:1px solid rgba(34,211,238,.2); border-radius:12px; background:rgba(34,211,238,.04);
@@ -201,10 +214,6 @@
 .skill-dot { width:6px; height:6px; border-radius:50%; background:#1e1e2a; border:1px solid #2a2a3a; }
 .skill-dot.on { background:#8b5cf6; border-color:#8b5cf6; box-shadow:0 0 6px rgba(139,92,246,.7); }
 .skill-level.c .skill-dot.on { background:#22d3ee; border-color:#22d3ee; box-shadow:0 0 6px rgba(34,211,238,.7); }
-.stats-grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:1rem; }
-.stats-grid.single { grid-template-columns:minmax(0,1fr); }
-.stat-num { font-family:'Syne',sans-serif; font-weight:800; font-size:clamp(2rem, 4.5vw, 2.5rem); }
-.stat-text { font-size:clamp(1.4rem, 3vw, 1.75rem); line-height:1.2; }
 .skill-card { background:#13131a;border:1px solid #1e1e2a;border-radius:12px;padding:1.5rem;transition:border-color .4s, opacity .65s ease, transform .65s ease; }
 .skill-card:hover { border-color:rgba(139,92,246,.3); }
 
@@ -297,7 +306,7 @@
   .hero-grid { grid-template-columns:minmax(0,1fr); gap:3.5rem; padding-top:3rem; }
   .hero-scroll-hint { display:none; }
   .contact-grid { grid-template-columns:minmax(0,1fr); gap:3rem; }
-  .about-grid { grid-template-columns:minmax(0,1fr); gap:2.5rem; }
+  .about-grid { grid-template-columns:minmax(0,1fr); gap:2rem; }
   .nav-badge { display:none; }
   .nav-links { gap:1.5rem; }
 }
@@ -338,4 +347,15 @@
 /* Responsive: nombre del Hero en dos columnas (>=1024px) */
 @media (min-width: 1024px) {
   .hero-name { font-size:clamp(3.5rem, 6.5vw, 5.5rem); }
+}
+
+/* Espaciado tras Sobre mí y tarjetas de áreas en móvil */
+@media (min-width: 768px) {
+  .section-tight + .section { padding-top:5rem; }
+}
+@media (max-width: 767px) {
+  .section-tight { padding:3.5rem 0; }
+}
+@media (max-width: 639px) {
+  .area-grid { grid-template-columns:minmax(0,1fr); }
 }
