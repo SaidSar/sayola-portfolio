@@ -1,6 +1,6 @@
 # Sayola · Portafolio
 
-Portafolio de Sayola, Ingeniero de Software por la UAdeO: proyectos web, móviles y videojuegos, disponible para proyectos y colaboraciones. Estilo minimalista y gamer, fondo oscuro con acentos neón. Sitio en español, de una sola página.
+Portafolio de Sayola, Ingeniero de Software: proyectos web, móviles y videojuegos, disponible para proyectos y colaboraciones. Estilo minimalista y gamer, fondo oscuro con acentos neón. Sitio en español, de una sola página.
 
 En producción: https://sayola-portfolio.vercel.app
 
@@ -39,7 +39,6 @@ Los datos de contacto viven en `src/config/site.js`. Los valores marcados con `P
 | `LINKEDIN_URL` | Perfil de LinkedIn | Se ocultan el icono del Hero y la fila de LinkedIn |
 | `FORMSPREE_ID` | ID del formulario de Formspree | El formulario queda deshabilitado con un aviso |
 | `CV_URL` | Ruta del CV, p. ej. `/cv.pdf` en `public/` | No se muestra el botón "Descargar CV" |
-| `GRADUATION_YEAR` | Año de egreso, p. ej. `'2026'` | No se muestra la tarjeta "Año de egreso" en Sobre mí |
 
 En `index.html`, `canonical`, `og:url`, `og:image` y `twitter:image` usan el dominio de producción (https://sayola-portfolio.vercel.app). Si cambias de dominio, actualízalos.
 

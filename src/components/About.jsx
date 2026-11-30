@@ -1,10 +1,8 @@
 import useReveal from '../hooks/useReveal'
 import SectionHeader from './SectionHeader'
-import { CV_URL, GRADUATION_YEAR } from '../config/site'
+import { CV_URL } from '../config/site'
 
 const FACTS = [
-  { num: 'Ing. en Software', label: 'UAdeO', text: true },
-  GRADUATION_YEAR && { num: GRADUATION_YEAR, label: 'Año de egreso' },
 ].filter(Boolean)
 
 const AREAS = ['Web', 'Móvil', 'Videojuegos']
@@ -20,7 +18,7 @@ export default function About() {
         <div ref={ref} className="about-grid">
           <div className={`reveal${visible ? ' in' : ''}`}>
             <p className="about-bio">
-              Soy Ingeniero de Software por la UAdeO (Sinaloa).
+              Soy Ingeniero de Software.
               Desarrollo proyectos web, móviles y videojuegos.
             </p>
             <ul className="about-areas" aria-label="Áreas de trabajo">
