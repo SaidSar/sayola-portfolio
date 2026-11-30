@@ -19,20 +19,42 @@ const PROJECTS = [
   },
   {
     id: '02',
-    title: 'SCHIZOPHRENIA',
-    sub: 'Videojuego de Horror Mobile',
-    desc: 'Juego de terror 3D en primera persona para Android, hecho en equipo con Godot 4.6.',
-    role: 'UI y programación',
-    stack: ['Godot 4.6', 'GDScript', 'Blender', 'Android'],
+    title: 'Luis Coffee Break POS',
+    sub: 'Sistema Punto de Venta',
+    desc: 'POS para cafetería con inventario, ventas y reportes en Excel. Incluye escaneo de menús con IA (Gemini).',
+    stack: ['React', 'TypeScript', 'Tailwind', 'Node.js', 'Express', 'Prisma', 'PostgreSQL', 'Socket.io', 'Gemini API'],
     status: 'dev',
     accent: '#22d3ee',
-    github: 'https://github.com/Divinepath6/Juego_terror',
-    githubLabel: 'GitHub · Divinepath6',
+    github: 'https://github.com/SaidSar/luis-coffee-pos',
     demo: null,
-    repo: 'Divinepath6/Juego_terror',
+    repo: 'SaidSar/luis-coffee-pos',
   },
   {
     id: '03',
+    title: 'ShelfLife',
+    sub: 'Inventario con códigos de barras',
+    desc: 'App de inventario con CRUD de productos, escaneo de códigos de barras con la cámara, autocompletado desde una API externa y alerta de stock mínimo.',
+    stack: ['.NET MAUI', 'ASP.NET Core Web API', 'EF Core', 'Azure SQL', 'CommunityToolkit.Mvvm'],
+    status: 'dev',
+    accent: '#8b5cf6',
+    github: null,
+    demo: null,
+    repo: null,
+  },
+  {
+    id: '04',
+    title: 'GestionEnvios',
+    sub: 'API de gestión logística de envíos',
+    desc: 'Proyecto académico. API REST que genera etiquetas PDF con código de barras Code128, registra la entrega a una transportadora simulada y rastrea por número de guía.',
+    stack: ['ASP.NET Core', '.NET 10', 'EF Core', 'Azure SQL', 'QuestPDF', 'ZXing.Net', 'Swagger'],
+    status: 'dev',
+    accent: '#22d3ee',
+    github: 'https://github.com/SaidSar/gestion-envios-api',
+    demo: null,
+    repo: 'SaidSar/gestion-envios-api',
+  },
+  {
+    id: '05',
     title: 'sayola-days',
     sub: 'Habit Tracker — React Native',
     desc: 'App móvil de seguimiento de hábitos con modo oscuro/claro, auth local con AsyncStorage y reset diario automático.',
@@ -44,16 +66,18 @@ const PROJECTS = [
     repo: 'SaidSar/sayola-days',
   },
   {
-    id: '04',
-    title: 'Luis Coffee Break POS',
-    sub: 'Sistema Punto de Venta',
-    desc: 'POS para cafetería con inventario, ventas y reportes en Excel. Incluye escaneo de menús con IA (Gemini).',
-    stack: ['React', 'TypeScript', 'Tailwind', 'Node.js', 'Express', 'Prisma', 'PostgreSQL', 'Socket.io', 'Gemini API'],
+    id: '06',
+    title: 'SCHIZOPHRENIA',
+    sub: 'Videojuego de Horror Mobile',
+    desc: 'Juego de terror 3D en primera persona para Android, hecho en equipo con Godot 4.6.',
+    role: 'UI y programación',
+    stack: ['Godot 4.6', 'GDScript', 'Blender', 'Android'],
     status: 'dev',
     accent: '#22d3ee',
-    github: 'https://github.com/SaidSar/luis-coffee-pos',
+    github: 'https://github.com/Divinepath6/Juego_terror',
+    githubLabel: 'GitHub · Divinepath6',
     demo: null,
-    repo: 'SaidSar/luis-coffee-pos',
+    repo: 'Divinepath6/Juego_terror',
   },
 ]
 
@@ -114,11 +138,14 @@ function Card({ p, delay }) {
               <li key={t} style={{ ...mono, padding:'.2rem .65rem', fontSize:'.7rem', color:'var(--txt-dim)', border:'1px solid #1e1e2a', borderRadius:3, background:'rgba(7,7,9,.5)' }}>{t}</li>
             ))}
           </ul>
+          {(p.github || gh || p.demo) && (
           <div style={{ display:'flex', alignItems:'center', flexWrap:'wrap', gap:'.75rem', paddingTop:'.75rem', borderTop:'1px solid #1e1e2a' }}>
-            <a href={p.github} target="_blank" rel="noopener noreferrer" className="card-link">
-              <GitHubIcon />
-              {p.githubLabel ?? 'GitHub'}
-            </a>
+            {p.github && (
+              <a href={p.github} target="_blank" rel="noopener noreferrer" className="card-link">
+                <GitHubIcon />
+                {p.githubLabel ?? 'GitHub'}
+              </a>
+            )}
             {gh && (
               <div style={{ display:'flex', gap:'.75rem', marginLeft:'auto' }}>
                 <span style={{ ...mono, fontSize:'.7rem', color:'var(--txt-faint)' }} aria-label={`${gh.stars} estrellas en GitHub`}>★ {gh.stars}</span>
@@ -129,6 +156,7 @@ function Card({ p, delay }) {
               <a href={p.demo} target="_blank" rel="noopener noreferrer" className="card-link card-link-demo">Demo →</a>
             )}
           </div>
+          )}
         </div>
       </article>
     </div>
@@ -143,11 +171,11 @@ export default function Projects() {
           label="Proyectos"
           title="Lo que he"
           highlight="construido"
-          desc="Proyectos académicos, personales y de portafolio."
+          desc="Proyectos académicos y personales."
         />
 
         <div className="proj-grid">
-          {PROJECTS.map((p, i) => <Card key={p.id} p={p} delay={i * 120} />)}
+          {PROJECTS.map((p, i) => <Card key={p.id} p={p} delay={(i % 2) * 120} />)}
         </div>
 
         <div style={{ marginTop:'3rem', textAlign:'center' }}>
