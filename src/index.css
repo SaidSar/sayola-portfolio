@@ -334,3 +334,8 @@
   .anim-scan { display:none; }
   .reveal { opacity:1; transform:none; }
 }
+
+/* Responsive: nombre del Hero en dos columnas (>=1024px) */
+@media (min-width: 1024px) {
+  .hero-name { font-size:clamp(3.5rem, 6.5vw, 5.5rem); }
+}
