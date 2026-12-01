@@ -2,7 +2,7 @@
 
 Portafolio de Sayola, Ingeniero de Software: proyectos web, móviles y videojuegos, disponible para proyectos y colaboraciones. Estilo minimalista y gamer, fondo oscuro con acentos neón. Sitio en español, de una sola página.
 
-En producción: https://sayola-portfolio.vercel.app
+En producción: https://sayola.is-a.dev
 
 ## Stack
 
@@ -40,7 +40,7 @@ Los datos de contacto viven en `src/config/site.js`. Los valores marcados con `P
 | `FORMSPREE_ID` | ID del formulario de Formspree | El formulario queda deshabilitado con un aviso |
 | `CV_URL` | Ruta del CV, p. ej. `/cv.pdf` en `public/` | No se muestra el botón "Descargar CV" |
 
-En `index.html`, `canonical`, `og:url`, `og:image` y `twitter:image` usan el dominio de producción (https://sayola-portfolio.vercel.app). Si cambias de dominio, actualízalos.
+En `index.html`, `canonical`, `og:url`, `og:image` y `twitter:image` usan el dominio de producción (https://sayola.is-a.dev). Si cambias de dominio, actualízalos.
 
 Los proyectos se editan en el arreglo `PROJECTS` de `src/components/Projects.jsx`. Si un proyecto tiene `repo` (`usuario/repositorio`), la tarjeta muestra estrellas y fecha de la última actualización.
 
